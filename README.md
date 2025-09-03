@@ -135,7 +135,9 @@ By the end of this book, you will have a deep understanding of various design pa
 
 _Ahmed Menshawy_ Ahmed Menshawy is the Vice President of AI Engineering at Mastercard. He leads the AI Engineering team, to drive development and operationalization of AI products, address broad range of challenges and technical debts for ML pipelines deployment. He also leads a team dedicated to creating several AI accelerators and capabilities, including serving engines and feature stores, aimed at enhancing various aspects of AI engineering.
 
-_Mahmoud Fahmy_ Mahmoud Fahmy is a Sr Machine Learning Engineer at Mastercard, specializing in the development and operationalization of AI products. His primary focus is on optimizing machine learning pipelines and navigating the intricate challenges of deploying models effectively for end customers.
+_Mahmoud Fahmy_ Mahmoud Fahmy  is the Lead AI Engineer at Mastercard, specializing in deploying machine learning models and integrating LLMs into enterprise environments. He has authored influential works such as Optimizing the Giants: Navigating Technical Challenges and Debt in LLM Deployment. His research focuses on on-premises LLM deployment strategies and governance frameworks for enterprise adoption. He explores Agentic AI, emphasizing autonomous decision-making systems for enterprise applications. As a recognized thought leader, Mahmoud bridges cutting-edge AI research with practical engineering to help organizations adopt LLMs responsibly and effectively.
+
+
 
 
 
